@@ -21,7 +21,9 @@ const nextYear = thisYear + 1;
 
 $$("[data-current-year]").forEach((el) => { el.textContent = String(thisYear); });
 $$("[data-next-year]").forEach((el) => { el.textContent = String(nextYear); });
-$$("[data-her-name]").forEach((el) => { el.textContent = CONFIG.herName; });
+$$("[data-her-name]").forEach((el) => {
+  el.textContent = (el.dataset.namePrefix || "") + CONFIG.herName;
+});
 $$("[data-from-name]").forEach((el) => { el.textContent = CONFIG.fromName; });
 
 /* ---------- سماء هادية ---------- */
@@ -69,7 +71,7 @@ function updateCountdown() {
   const diff = Math.max(0, target - now);
 
   if (diff === 0) {
-    $("#countdown").innerHTML = '<p class="countdown-done">بدأ العام الجديد.. كل سنة وأنتِ بخير</p>';
+    $("#countdown").innerHTML = '<p class="countdown-done">السنة الجديدة بدأت.. كل سنة وأنتِ طيبة</p>';
     return;
   }
 
