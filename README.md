@@ -42,7 +42,7 @@ fireworkDuration: 3800
 النسخة دي اتعملت بعد مراجعة مبادئ من [ui-skills](https://www.ui-skills.com/) (UI Research / Frontend Design / Better UI / Playbook). المهم منها هنا:
 
 - هوية واضحة: ليل أخضر غامق، ورق كريمي، ولمسة نحاس واحدة. الشجرة SVG مرسومة بالكامل بدون صور.
-- خطان أساسيان: `Traditional Arabic` للعناوين و`Segoe UI` للنص، و`Andalus` لاسم «فاتن» فقط.
+- خطوط محلية بالكامل جوه `fonts/` (SIL OFL) فمفيش اعتماد على خطوط الجهاز أو CDN: `Amiri` للعناوين، `Aref Ruqaa` لاسم «فاتن»، و`IBM Plex Sans Arabic` للنص والأرقام.
 - الرسالة بتتكتب كلمة كلمة بتأخير 24ms، مع خط بيمتد تحت التوقيع. التقسيم بالكلمات مش بالحروف عشان تشكيل العربي يفضل سليم.
 - الأرقام `tabular-nums`، أهداف اللمس 44px، `:focus-visible` واضح، labels ظاهرة، و`prefers-reduced-motion` بيوقف الأنيميشن ويظهر الرسالة كاملة.
 
