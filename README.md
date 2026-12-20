@@ -2,7 +2,7 @@
 
 موقع هدية **فرونت-إند فقط**: شجرة مرسومة، عدّاد للسنة الجديدة، ضرف بكلمة سر، ورسالة بتتكتب قدامها كلمة كلمة.
 
-**الرابط:** https://mostafa7amedfront.github.io/faten-newyear/
+**الرابط:** https://mostafa7amedfront.github.io/
 
 ## التشغيل
 افتح `index.html` مباشرة في المتصفح. أو:
@@ -14,8 +14,11 @@ python -m http.server 8000
 ثم `http://localhost:8000`.
 
 ## النشر
-الموقع منشور على GitHub Pages من مستودع `Mostafa7amedFront/faten-newyear` (فرع `main`).
-أي تعديل: `git add -A && git commit -m "..." && git push` والموقع بيتحدث لوحده خلال دقيقة تقريباً.
+الموقع منشور على GitHub Pages مجاناً على رابطين:
+- `https://mostafa7amedfront.github.io/` (الرابط الأساسي — من مستودع `Mostafa7amedFront.github.io`)
+- `https://mostafa7amedfront.github.io/faten-newyear/` (نسخة احتياطية — من مستودع `faten-newyear`)
+
+أي تعديل: `git add -A && git commit -m "..." && git push origin main && git push root main` والموقع بيتحدث لوحده خلال دقيقة تقريباً.
 
 ## التخصيص
 من أول `script.js` داخل `CONFIG`:
