@@ -289,7 +289,10 @@ function prepareLetter() {
 function playLetter() {
   prepareLetter();
   if (reduceMotion) return;
+  letterSheet.classList.add("resetting");
   letterSheet.classList.remove("revealed");
+  void letterSheet.offsetWidth;
+  letterSheet.classList.remove("resetting");
   void letterSheet.offsetWidth;
   letterSheet.classList.add("revealed");
 }
@@ -354,6 +357,7 @@ document.addEventListener("keydown", (event) => {
 });
 hintBtn.addEventListener("click", showHint);
 $("#replayBtn").addEventListener("click", () => {
+  overlay.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
   playLetter();
   startFireworks();
   playChime();

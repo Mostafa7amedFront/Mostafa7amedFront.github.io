@@ -707,6 +707,15 @@ body.ready .enter-6 { transition-delay: 520ms; }
   filter: none;
 }
 
+/* إعادة تشغيل الكتابة من الأول من غير ما تتحرك العناصر للخلف */
+.letter-sheet.resetting .reveal-line,
+.letter-sheet.resetting .reveal .word,
+.letter-sheet.resetting .reveal-late,
+.letter-sheet.resetting .letter-head::after,
+.letter-sheet.resetting .sign-stroke path {
+  transition: none !important;
+}
+
 .reveal-late {
   opacity: 0;
   transform: translateY(8px);
@@ -809,6 +818,15 @@ body.ready .enter-6 { transition-delay: 520ms; }
   .moon { width: min(46%, 230px); top: 6%; }
   .hero-copy { margin: 0 auto; }
   .dateline, .countdown, .hero-actions { justify-content: center; }
+  .dedication { justify-content: center; }
+  .dedication::before {
+    content: "";
+    flex: 1;
+    max-width: 72px;
+    height: 1px;
+    background: linear-gradient(to right, var(--hairline), transparent);
+  }
+  .dedication::after { max-width: 72px; flex: 0 1 72px; }
   .dateline { margin-bottom: 14px; }
   .lead { margin-inline: auto; }
   .countdown { margin-inline: auto; }
